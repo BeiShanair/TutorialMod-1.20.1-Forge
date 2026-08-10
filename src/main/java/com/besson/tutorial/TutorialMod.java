@@ -12,6 +12,8 @@ import com.besson.tutorial.renderer.ModBoatRenderer;
 import com.besson.tutorial.renderer.SeatEntityRenderer;
 import com.besson.tutorial.sound.ModSounds;
 import com.besson.tutorial.villager.ModVillagers;
+import com.besson.tutorial.worldgen.biome.ModSurfaceRules;
+import com.besson.tutorial.worldgen.biome.ModTerraBlenderAPI;
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.BoatModel;
@@ -39,6 +41,7 @@ import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.slf4j.Logger;
+import terrablender.api.SurfaceRuleManager;
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(TutorialMod.MOD_ID)
@@ -70,6 +73,8 @@ public class TutorialMod
 
         ModBlockEntities.register(modEventBus);
 
+        ModTerraBlenderAPI.registerRegions();
+
         // Register ourselves for server and other game events we are interested in
         MinecraftForge.EVENT_BUS.register(this);
 
@@ -94,6 +99,8 @@ public class TutorialMod
         
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.SIMPLE_FLOWER.getId(), ModBlocks.POTTED_SIMPLE_FLOWER);
+
+            SurfaceRuleManager.addSurfaceRules(SurfaceRuleManager.RuleCategory.OVERWORLD, TutorialMod.MOD_ID, ModSurfaceRules.makeRules());
         });
     }
 

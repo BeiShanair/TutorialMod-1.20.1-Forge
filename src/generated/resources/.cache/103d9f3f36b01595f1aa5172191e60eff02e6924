@@ -1,9 +1,10 @@
-// 1.20.1	2026-08-04T13:51:00.1583528	Registries
+// 1.20.1	2026-08-10T13:53:20.629444	Registries
 d475f88c31462333a7e2b9294b177498c6ba8484 data/tutorial_mod/forge/biome_modifier/add_end_ice_ether_ore.json
 d5470986f89960dac957b3fcba83d9e611b92153 data/tutorial_mod/forge/biome_modifier/add_ice_ether_ore.json
 626955a593063988eeda0c8a90cc0d8414858d67 data/tutorial_mod/forge/biome_modifier/add_ice_ether_tree.json
 03be4ff62070024eaf5fd67afbca0c25e142a29f data/tutorial_mod/forge/biome_modifier/add_nether_ice_ether_ore.json
 cd441be9796903961550db0885948e641120a503 data/tutorial_mod/forge/biome_modifier/add_simple_flower.json
+4f2c219154d7895b80525a4fb9311dee62842628 data/tutorial_mod/worldgen/biome/diamond_biome.json
 f6b626f6225140c5739717c5aec4f1ce9be8d110 data/tutorial_mod/worldgen/configured_feature/end_ice_ether_ore.json
 13897b6ef2e496a60058ea162b20f187208acab5 data/tutorial_mod/worldgen/configured_feature/ice_ether_ore.json
 fffd07c9a51df8d7a20a696f92a369e65340ac76 data/tutorial_mod/worldgen/configured_feature/ice_ether_tree.json
