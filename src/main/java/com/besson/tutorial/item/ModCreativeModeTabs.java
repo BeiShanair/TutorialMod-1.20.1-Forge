@@ -90,6 +90,9 @@ public class ModCreativeModeTabs {
                         
                         pOutput.accept(ModItems.ICE_ETHER_SIGN.get());
                         pOutput.accept(ModItems.ICE_ETHER_HANGING_SIGN.get());
+                        
+                        pOutput.accept(ModItems.ICE_ETHER_BOAT.get());
+                        pOutput.accept(ModItems.ICE_ETHER_CHEST_BOAT.get());
                     }).build());
 
     public static final RegistryObject<CreativeModeTab> MATERIAL =

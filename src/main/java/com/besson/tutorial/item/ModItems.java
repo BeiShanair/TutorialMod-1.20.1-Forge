@@ -2,11 +2,9 @@ package com.besson.tutorial.item;
 
 import com.besson.tutorial.TutorialMod;
 import com.besson.tutorial.block.ModBlocks;
+import com.besson.tutorial.entity.custom.ModBoatEntity;
 import com.besson.tutorial.fluid.ModFluids;
-import com.besson.tutorial.item.custom.CustomArmorItem;
-import com.besson.tutorial.item.custom.ModFuelItem;
-import com.besson.tutorial.item.custom.PickaxeAxeItem;
-import com.besson.tutorial.item.custom.ProspectorItem;
+import com.besson.tutorial.item.custom.*;
 import com.besson.tutorial.sound.ModSounds;
 import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -77,6 +75,11 @@ public class ModItems {
     public static final RegistryObject<Item> ICE_ETHER_HANGING_SIGN = ITEMS.register("ice_ether_hanging_sign",
             () -> new HangingSignItem(ModBlocks.ICE_ETHER_HANGING_SIGN.get(), ModBlocks.ICE_ETHER_WALL_HANGING_SIGN.get(),
                     new Item.Properties().stacksTo(16)));
+    
+    public static final RegistryObject<Item> ICE_ETHER_BOAT = ITEMS.register("ice_ether_boat",
+            () -> new ModBoatItem(false, ModBoatEntity.Type.ICE_ETHER, new Item.Properties()));
+    public static final RegistryObject<Item> ICE_ETHER_CHEST_BOAT = ITEMS.register("ice_ether_chest_boat",
+            () -> new ModBoatItem(true, ModBoatEntity.Type.ICE_ETHER, new Item.Properties()));
 
     public static final RegistryObject<Item> A_MOMENT_APART_MUSIC_DISC =
             ITEMS.register("a_moment_apart_music_disc",
