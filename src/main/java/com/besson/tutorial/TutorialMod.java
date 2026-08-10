@@ -15,6 +15,7 @@ import com.besson.tutorial.villager.ModVillagers;
 import com.besson.tutorial.worldgen.biome.ModSurfaceRules;
 import com.besson.tutorial.worldgen.biome.ModTerraBlenderAPI;
 import com.mojang.logging.LogUtils;
+import net.kyrptonaught.customportalapi.api.CustomPortalBuilder;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.BoatModel;
 import net.minecraft.client.model.ChestBoatModel;
@@ -24,6 +25,7 @@ import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.client.renderer.blockentity.SignRenderer;
 import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.FlowerPotBlock;
@@ -102,6 +104,14 @@ public class TutorialMod
 
             SurfaceRuleManager.addSurfaceRules(SurfaceRuleManager.RuleCategory.OVERWORLD, TutorialMod.MOD_ID, ModSurfaceRules.makeRules());
         });
+
+        CustomPortalBuilder.beginPortal()
+                .frameBlock(ModBlocks.ICE_ETHER_BLOCK.get())
+                .lightWithItem(ModItems.ICE_ETHER.get())
+                .forcedSize(2, 3)
+                .destDimID(ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, "test"))
+                .tintColor(0xc76a4f)
+                .registerPortal();
     }
 
     // Add the example block item to the building blocks tab

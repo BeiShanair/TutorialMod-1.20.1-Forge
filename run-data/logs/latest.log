@@ -1,43 +1,44 @@
-[108月2026 13:53:13.129] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, E:\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, tutorial_mod, --all, --output, F:\Modding\TutorialMod-1.20.1-Forge\src\generated\resources, --existing, F:\Modding\TutorialMod-1.20.1-Forge\src\main\resources]
-[108月2026 13:53:13.135] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.19 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[108月2026 13:53:13.253] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
-[108月2026 13:53:13.303] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/E:/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23132!/ Service=ModLauncher Env=CLIENT
-[108月2026 13:53:13.586] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.0\f0c0b352173d0a378cbdcec9cfc4ba65899a721\javafmllanguage-1.20.1-47.4.0.jar is missing mods.toml file
-[108月2026 13:53:13.590] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.0\e862740d8c84d08dbfedea412bef88fe42e727c5\lowcodelanguage-1.20.1-47.4.0.jar is missing mods.toml file
-[108月2026 13:53:13.593] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.0\5719b3a297a33f877ed5dde4cb4bd75c859096af\mclanguage-1.20.1-47.4.0.jar is missing mods.toml file
-[108月2026 13:53:13.597] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.0\235975dafa4309945b59c56b53f31dc5b65a6051\fmlcore-1.20.1-47.4.0.jar is missing mods.toml file
-[108月2026 13:53:13.692] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
-[108月2026 13:53:15.008] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[108月2026 13:53:15.012] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, E:\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, tutorial_mod, --all, --output, F:\Modding\TutorialMod-1.20.1-Forge\src\generated\resources, --existing, F:\Modding\TutorialMod-1.20.1-Forge\src\main\resources]
-[108月2026 13:53:15.430] [main/INFO] [mixin/]: Remapping refMap terrablender.refmap.json using F:\Modding\TutorialMod-1.20.1-Forge\build\createSrgToMcp\output.srg
-[108月2026 13:53:15.432] [main/INFO] [mixin/]: Remapping refMap terrablender.refmap.json using F:\Modding\TutorialMod-1.20.1-Forge\build\createSrgToMcp\output.srg
-[108月2026 13:53:15.735] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [tutorial_mod]
-[108月2026 13:53:19.642] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
-[108月2026 13:53:19.646] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
-[108月2026 13:53:19.690] [modloading-worker-0/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
-[108月2026 13:53:19.690] [modloading-worker-0/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
-[108月2026 13:53:19.690] [modloading-worker-0/INFO] [terrablender/]: Registered region tutorial_mod:overworld to index 1 for type OVERWORLD
-[108月2026 13:53:20.064] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
-[108月2026 13:53:20.064] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
-[108月2026 13:53:20.288] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
-[108月2026 13:53:20.333] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 44 ms
-[108月2026 13:53:20.334] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
-[108月2026 13:53:20.390] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 55 ms
-[108月2026 13:53:20.390] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id tutorial_mod
-[108月2026 13:53:20.439] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id tutorial_mod finished after 50 ms
-[108月2026 13:53:20.440] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id tutorial_mod
-[108月2026 13:53:20.441] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id tutorial_mod finished after 1 ms
-[108月2026 13:53:20.441] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:point_of_interest_type mod id vanilla
-[108月2026 13:53:20.442] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:point_of_interest_type mod id vanilla finished after 1 ms
-[108月2026 13:53:20.442] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: tutorial_mod
-[108月2026 13:53:20.586] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: tutorial_mod finished after 143 ms
-[108月2026 13:53:20.586] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: tutorial_mod
-[108月2026 13:53:20.592] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: tutorial_mod finished after 6 ms
-[108月2026 13:53:20.592] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
-[108月2026 13:53:20.594] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 1 ms
-[108月2026 13:53:20.595] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: zh_cn
-[108月2026 13:53:20.595] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: zh_cn finished after 0 ms
-[108月2026 13:53:20.595] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
-[108月2026 13:53:20.627] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 31 ms
-[108月2026 13:53:20.628] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 339 ms
-[108月2026 13:53:20.640] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 233, old count: 232, new count: 234, removed stale: 0, written: 1
+[108月2026 14:31:29.413] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, E:\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, tutorial_mod, --all, --output, F:\Modding\TutorialMod-1.20.1-Forge\src\generated\resources, --existing, F:\Modding\TutorialMod-1.20.1-Forge\src\main\resources]
+[108月2026 14:31:29.418] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.19 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[108月2026 14:31:29.536] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[108月2026 14:31:29.583] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/E:/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23132!/ Service=ModLauncher Env=CLIENT
+[108月2026 14:31:29.918] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.0\f0c0b352173d0a378cbdcec9cfc4ba65899a721\javafmllanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[108月2026 14:31:29.922] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.0\e862740d8c84d08dbfedea412bef88fe42e727c5\lowcodelanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[108月2026 14:31:29.926] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.0\5719b3a297a33f877ed5dde4cb4bd75c859096af\mclanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[108月2026 14:31:29.930] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.0\235975dafa4309945b59c56b53f31dc5b65a6051\fmlcore-1.20.1-47.4.0.jar is missing mods.toml file
+[108月2026 14:31:30.037] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[108月2026 14:31:31.385] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[108月2026 14:31:31.393] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, E:\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, tutorial_mod, --all, --output, F:\Modding\TutorialMod-1.20.1-Forge\src\generated\resources, --existing, F:\Modding\TutorialMod-1.20.1-Forge\src\main\resources]
+[108月2026 14:31:31.849] [main/INFO] [mixin/]: Remapping refMap cpapireforged.refmap.json using F:\Modding\TutorialMod-1.20.1-Forge\build\createSrgToMcp\output.srg
+[108月2026 14:31:31.850] [main/INFO] [mixin/]: Remapping refMap terrablender.refmap.json using F:\Modding\TutorialMod-1.20.1-Forge\build\createSrgToMcp\output.srg
+[108月2026 14:31:31.852] [main/INFO] [mixin/]: Remapping refMap terrablender.refmap.json using F:\Modding\TutorialMod-1.20.1-Forge\build\createSrgToMcp\output.srg
+[108月2026 14:31:32.354] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [tutorial_mod]
+[108月2026 14:31:36.210] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
+[108月2026 14:31:36.210] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
+[108月2026 14:31:36.315] [modloading-worker-0/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[108月2026 14:31:36.316] [modloading-worker-0/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
+[108月2026 14:31:36.316] [modloading-worker-0/INFO] [terrablender/]: Registered region tutorial_mod:overworld to index 1 for type OVERWORLD
+[108月2026 14:31:36.704] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[108月2026 14:31:36.705] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[108月2026 14:31:36.887] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[108月2026 14:31:36.938] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 49 ms
+[108月2026 14:31:36.938] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[108月2026 14:31:36.992] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 54 ms
+[108月2026 14:31:36.992] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id tutorial_mod
+[108月2026 14:31:37.052] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id tutorial_mod finished after 58 ms
+[108月2026 14:31:37.052] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id tutorial_mod
+[108月2026 14:31:37.053] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id tutorial_mod finished after 1 ms
+[108月2026 14:31:37.053] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:point_of_interest_type mod id vanilla
+[108月2026 14:31:37.055] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:point_of_interest_type mod id vanilla finished after 1 ms
+[108月2026 14:31:37.055] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: tutorial_mod
+[108月2026 14:31:37.208] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: tutorial_mod finished after 152 ms
+[108月2026 14:31:37.208] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: tutorial_mod
+[108月2026 14:31:37.212] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: tutorial_mod finished after 4 ms
+[108月2026 14:31:37.212] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
+[108月2026 14:31:37.215] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 1 ms
+[108月2026 14:31:37.215] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: zh_cn
+[108月2026 14:31:37.215] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: zh_cn finished after 0 ms
+[108月2026 14:31:37.215] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
+[108月2026 14:31:37.239] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 24 ms
+[108月2026 14:31:37.239] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 352 ms
+[108月2026 14:31:37.251] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 234, old count: 233, new count: 235, removed stale: 0, written: 1

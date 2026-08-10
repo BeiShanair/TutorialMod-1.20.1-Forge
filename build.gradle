@@ -130,6 +130,11 @@ repositories {
     maven {
         url = 'https://repo.spongepowered.org/repository/maven-public/'
     }
+
+    maven {
+        name = "AzureDoom Mods"
+        url = "https://maven.azuredoom.com/mods"
+    }
 }
 
 dependencies {
@@ -155,6 +160,7 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
     implementation fg.deobf('com.github.glitchfiend:TerraBlender-forge:1.20.1-3.0.1.10')
+    implementation fg.deobf('net.kyrptonaught.customportalapi:customportalapi-reforged:1.0.2')
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
